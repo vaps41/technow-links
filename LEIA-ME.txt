@@ -1,0 +1,16 @@
+Página de links TechNow
+
+Como publicar:
+1. Crie um repositório novo no GitHub (ex.: technow-links).
+2. Add file > Upload files e envie o index.html deste zip.
+3. Commit changes.
+4. Na Vercel: Add New > Project, importe esse repositório e Deploy (sem mudar nada).
+5. O endereço que a Vercel der é o link que vai pra bio do Instagram.
+
+Botões da página:
+- Meu PC roda GTA 6? https://pcrodagta6.vercel.app/
+- Instagram https://www.instagram.com/technow_2/
+- TikTok https://www.tiktok.com/@technow_2
+- YouTube https://www.youtube.com/@TechNow2
+- Threads https://www.threads.net/@technow_2
+- X https://x.com/Technow_2
